@@ -3,7 +3,7 @@ name: Deploy Py files to S3 prodpy
 on:
   push:
     branches:
-      - main
+      - master
     paths:
       - "**/*.py"
 
