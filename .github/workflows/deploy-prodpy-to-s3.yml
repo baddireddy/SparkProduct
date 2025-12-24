@@ -1,11 +1,7 @@
 name: Deploy Py files to S3 prodpy
 
 on:
-  push:
-    branches:
-      - master
-    paths:
-      - "**/*.py"
+  workflow_dispatch:
 
 jobs:
   upload-to-s3:
